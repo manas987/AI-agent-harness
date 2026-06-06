@@ -1,1 +1,5 @@
 node_modules
+db.json
+config/db.json
+.env
+*.log
